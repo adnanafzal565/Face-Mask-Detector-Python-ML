@@ -12,5 +12,12 @@ python3 train.py
 python3 detect_mask.py
 ```
 
+## Tests
+
+![Without Mask](./tests/without-mask.png)
+
+![With Mask](./tests/with-mask.png)
+
+
 ## Demo
 https://youtu.be/m_KX_EwtKTs
